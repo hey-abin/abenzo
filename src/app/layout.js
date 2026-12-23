@@ -2,6 +2,7 @@ import { Inter, Space_Grotesk } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 import { SITE_URL, CONTACT, ANALYTICS } from './lib/constants';
+import ChristmasSnow from './components/ChristmasSnow';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space' });
@@ -229,6 +230,7 @@ export default function RootLayout({ children }) {
         className={`${inter.variable} ${spaceGrotesk.variable} bg-abenzo-dark text-white antialiased`}
       >
         {children}
+        <ChristmasSnow />
 
         {/* ── Meta Pixel ─────────────────────────────────────────
             strategy="lazyOnload" → loads during browser idle time,
